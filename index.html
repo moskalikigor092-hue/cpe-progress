@@ -201,7 +201,11 @@ const WORKBOOK = [
   {date:'Dec 30', part:'Part 4', set:'Set 2 · Inversion & fronting', score:23, total:40, questions:20},
   {date:'Dec 30', part:'Part 4', set:'Set 17 · Adjective + preposition', score:31, total:40, questions:20},
   {date:'Dec 30', part:'Part 2', set:'Set 2 · Prepositions in fixed phrases', score:17, total:20, questions:20},
-  {date:'Dec 30', part:'Part 1', set:'Text 2 · A map in the attic', score:6, total:8, questions:8}
+  {date:'Dec 30', part:'Part 1', set:'Text 2 · A map in the attic', score:6, total:8, questions:8},
+  {date:'Dec 31', part:'Part 4', set:'Set 3 · Passives & reporting structures', score:27, total:40, questions:20},
+  {date:'Dec 31', part:'Part 2', set:'Text 1 · The man who never slept in', score:7, total:8, questions:8},
+  {date:'Dec 31', part:'Part 2', set:'Text 2 · Salt', score:6, total:8, questions:8},
+  {date:'Dec 31', part:'Part 1', set:'Text 3 · Why we love sad songs', score:8, total:8, questions:8}
 ];
 {
   const rest = v => fmt(100 - Math.round(v*10)/10), $ = i => document.getElementById(i), sum = (a,k) => a.reduce((s,r) => s + r[k], 0), pc = a => 100*sum(a,'score')/sum(a,'total');

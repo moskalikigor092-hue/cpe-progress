@@ -148,7 +148,7 @@ footer{color:var(--muted);font-size:12px}
 <div class="tw"><table><thead><tr><th class="num">#</th><th>Part</th><th>Source</th><th class="num">Score</th><th class="num">Out of</th><th class="num">%</th><th>Note</th></tr></thead><tbody id="log"></tbody></table></div>
 </section>
 
-<footer>Last updated: <span id="updated">31 December 2026</span></footer>
+<footer>Last updated: <span id="updated">1 January 2027</span></footer>
 </div>
 
 <script>
@@ -205,7 +205,12 @@ const WORKBOOK = [
   {date:'Dec 31', part:'Part 4', set:'Set 3 · Passives & reporting structures', score:27, total:40, questions:20},
   {date:'Dec 31', part:'Part 2', set:'Text 1 · The man who never slept in', score:7, total:8, questions:8},
   {date:'Dec 31', part:'Part 2', set:'Text 2 · Salt', score:6, total:8, questions:8},
-  {date:'Dec 31', part:'Part 1', set:'Text 3 · Why we love sad songs', score:8, total:8, questions:8}
+  {date:'Dec 31', part:'Part 1', set:'Text 3 · Why we love sad songs', score:8, total:8, questions:8},
+  {date:'Jan 1', part:'Part 4', set:'Set 13 · Fixed phrases', score:21, total:40, questions:20},
+  {date:'Jan 1', part:'Part 2', set:'Text 3 · Lost in translation', score:5, total:8, questions:8},
+  {date:'Jan 1', part:'Part 2', set:'Text 4 · The bridge builders', score:3, total:8, questions:8},
+  {date:'Jan 1', part:'Part 3', set:'Text 1 · The scent of the past', score:5, total:8, questions:8},
+  {date:'Jan 1', part:'Part 1', set:'Sentences 1–18 · Verb partners', score:16, total:18, questions:18}
 ];
 {
   const rest = v => fmt(100 - Math.round(v*10)/10), $ = i => document.getElementById(i), sum = (a,k) => a.reduce((s,r) => s + r[k], 0), pc = a => 100*sum(a,'score')/sum(a,'total');
